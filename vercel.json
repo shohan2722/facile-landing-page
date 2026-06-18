@@ -1,7 +1,4 @@
 {
   "buildCommand": "exit 0",
-  "outputDirectory": ".",
-  "deploymentProtection": {
-    "enabled": false
-  }
+  "outputDirectory": "."
 }
